@@ -1,0 +1,35 @@
+name: frontend
+description: "A new Flutter project."
+
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^1.2.1          # Pour lancer les requêtes vers le backend Spring Boot
+  provider: ^6.1.2      # Pour la gestion d'état globale (User Session, Vidéos)
+  video_player: ^2.8.6  # Le lecteur vidéo natif officiel de Flutter
+  chewie: ^1.8.1        # Une surcouche superbe pour donner des contrôles pros au player
+  shared_preferences: ^2.2.3 # Pour stocker localement le jeton JWT (rester connecté)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^6.0.0
+
+
+flutter:
+
+
+  uses-material-design: true
